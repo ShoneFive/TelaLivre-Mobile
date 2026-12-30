@@ -15,5 +15,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: telalivre-build
-          path: **/*.apk
+          path: '**/*.apk'
           if-no-files-found: error
