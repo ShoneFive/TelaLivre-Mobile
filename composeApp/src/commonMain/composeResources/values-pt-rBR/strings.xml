@@ -2698,4 +2698,6 @@
     <string name="rewatch_prompt_subtitle">Iniciar uma sessão de revisão no Simkl?</string>
     <string name="calendar_title">Calendário</string>
     <string name="player_android_libmpv_output_gpu_desc">Renderizador de compatibilidade para dispositivos com problemas no GPU next.</string>
+    <string name="telalivre_support_title">Apoiar o TelaLivre</string>
+    <string name="telalivre_support_description">Ajude a manter este fork brasileiro independente</string>
 </resources>

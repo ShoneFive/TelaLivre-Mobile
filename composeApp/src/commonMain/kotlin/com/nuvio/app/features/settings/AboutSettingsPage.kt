@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.BugReport
+import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.rounded.Policy
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -27,11 +28,15 @@ import nuvio.composeapp.generated.resources.compose_settings_root_about_section
 import nuvio.composeapp.generated.resources.compose_settings_root_check_updates_description
 import nuvio.composeapp.generated.resources.compose_settings_root_check_updates_title
 import nuvio.composeapp.generated.resources.compose_settings_root_privacy_policy_description
+import nuvio.composeapp.generated.resources.telalivre_support_description
+import nuvio.composeapp.generated.resources.telalivre_support_title
 import nuvio.composeapp.generated.resources.updates_debug_test_description
 import nuvio.composeapp.generated.resources.updates_debug_test_title
 import org.jetbrains.compose.resources.stringResource
 
 private const val PRIVACY_POLICY_URL = "https://nuvio.tv/privacy-policy"
+// TODO(Igor): troque pelo seu link real de apoio (Pix, Ko-fi ou GitHub Sponsors).
+private const val TELALIVRE_SUPPORT_URL = "https://github.com/ShoneFive/TelaLivre#apoiar"
 
 internal fun LazyListScope.aboutSettingsContent(
     isTablet: Boolean,
@@ -58,6 +63,14 @@ internal fun LazyListScope.aboutSettingsContent(
                     )
                     SettingsGroupDivider(isTablet = isTablet)
                 }
+                SettingsNavigationRow(
+                    title = stringResource(Res.string.telalivre_support_title),
+                    description = stringResource(Res.string.telalivre_support_description),
+                    icon = Icons.Default.Favorite,
+                    isTablet = isTablet,
+                    onClick = { uriHandler.openUri(TELALIVRE_SUPPORT_URL) },
+                )
+                SettingsGroupDivider(isTablet = isTablet)
                 SettingsNavigationRow(
                     title = stringResource(Res.string.compose_settings_page_privacy_policy),
                     description = stringResource(Res.string.compose_settings_root_privacy_policy_description),

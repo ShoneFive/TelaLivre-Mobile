@@ -1,3 +1,5 @@
+> **TelaLivre — fork independente do Nuvio.** Este projeto não é afiliado ao Nuvio. Ele não fornece filmes, séries, canais nem addons pré-instalados. Addons e fontes são adicionados pelo próprio usuário, que é responsável por usar apenas conteúdo que tem autorização para acessar. Código sob GPL-3.0, com créditos ao projeto original.
+
 <div align="center">
 
   <img src="https://nuvio.tv/assets/nuvio-app-logo-wordmark.webp" alt="Nuvio" width="320" />
